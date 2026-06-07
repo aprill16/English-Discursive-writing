@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edexcel International GCSE English Language B Section C Course</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="access-locked">
+  <section id="access-screen" class="access-screen" aria-labelledby="access-title">
+    <div class="access-card">
+      <p class="eyebrow">Edexcel International GCSE English Language B</p>
+      <h1 id="access-title">Section C: Q9 Discursive Writing Course</h1>
+      <p class="access-teacher">Daw Sandar Thein</p>
+      <p class="access-qualifications">M.A. (English), Dip in ELT, Cert in TESOL Pedagogies &amp; Practices, University of Oregon</p>
+      <p class="access-note">This course is for enrolled students only.</p>
+      <p class="access-note">For enrolled students only. Your teacher will provide access.</p>
+      <form id="access-form" class="access-form">
+        <label for="course-password">Class password</label>
+        <input id="course-password" type="password" autocomplete="off" required />
+        <button class="primary-button" type="submit">Enter Course</button>
+        <p id="access-error" class="access-error" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <header class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Edexcel International GCSE English Language B</p>
+      <h1>Section C: Q9 Discursive Writing Course</h1>
+      <p class="subtitle">A beginner-friendly course to build your Q9 skills step by step and practise with exam-style topics.</p>
+      <div class="teacher-identity" aria-label="Course teacher">
+        <p class="teacher-name">Daw Sandar Thein</p>
+        <p class="teacher-qualifications">M.A. (English), Dip in ELT, Cert in TESOL Pedagogies &amp; Practices, University of Oregon</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="course-panel">
+      <div class="course-top">
+        <div>
+          <p class="eyebrow" id="module-label">Module 1 of 11</p>
+          <h2 id="module-title">Welcome to the course</h2>
+          <p id="module-description" class="small-copy">Learn the skills needed for Edexcel Section C and practise with real Band 9 topics later in the course.</p>
+        </div>
+        <div class="progress-shell">
+          <div class="progress-meta">
+            <span id="progress-text">0% complete</span>
+          </div>
+          <div class="progress-bar">
+            <div id="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="module-content" class="module-card"></div>
+
+      <div class="course-actions">
+        <button id="home-button" class="secondary-button" type="button">Home</button>
+        <button id="back-button" class="secondary-button" type="button">Back</button>
+        <button id="next-button" class="primary-button" type="button">Next</button>
+        <button id="complete-button" class="secondary-button" type="button">Mark as Complete</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <span>Edexcel Section C practice course for Language B. Open `index.html` in your browser to use the course.</span>
+    <button id="logout-button" class="logout-button" type="button">Log out</button>
+  </footer>
+
+  <script src="data/modules.js"></script>
+  <script src="data/topics.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
